@@ -859,6 +859,19 @@
 
 #### 小工具
 
+- [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next)
+  [[Release](https://github.com/chongyangzhang92-hub/Sol-Next/releases/tag/v0.1.0-beta)]
+  [[网站](https://chongyangzhang92-hub.github.io/Sol-Next/)]
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/chongyangzhang92-hub/Sol-Next?style=flat"></sub>
+
+  <details>
+
+  <summary>围绕“快”与“省 Token”打造的完全开源 Android 手机 AI 智能体（Apache-2.0，仅 Android 10–16）。</summary><br/>
+
+  原生 Rust 2024 + Kotlin 构建，支持独立后台虚拟屏静默执行、全离线低延迟语音与通知播报（按一次音量键立刻静音）、敏感操作默认人工确认，零内置 API Key（支持 BYOK 与本地 Ollama），26.2 秒一镜到底完成 20 步跨应用实机任务，欢迎自由下载、复刻与二次开发。
+
+  </details>
+
 - [Tape Measure](https://github.com/SecUSo/privacy-friendly-tape-measure)
   [[F-Droid](https://f-droid.org/packages/org.secuso.privacyfriendlytapemeasure/)]
   [[网站](https://secuso.aifb.kit.edu/english/Tape_Measure_and_Ruler.php)]
