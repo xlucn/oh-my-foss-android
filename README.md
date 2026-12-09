@@ -31,7 +31,7 @@
 
 #### F-Droid 客户端
 
-[F-Droid](https://f-droid.org) 是著名的开源安卓软件平台，其客户端提供软件的安装。F-Droid 官方源会从源代码编译独立的安装文件，因此可检验软件中的不安全以及非开源因素，使得 F-Droid 上的软件保证很高的安全性和开源性。
+[F-Droid](https://f-droid.org/) 是著名的开源安卓软件平台，其客户端提供软件的安装。F-Droid 官方源会从源代码编译独立的安装文件，因此可检验软件中的不安全以及非开源因素，使得 F-Droid 上的软件保证很高的安全性和开源性。
 
 还存在 IzzyOnDroid 等第三方 F-Droid 仓库。如果熟悉 Linux 的用户，会很了解这个概念，即只增加一个软件来源，但保持和 F-Droid 官方源软件相同的安装方式。这些第三方仓库丰富了软件的数量，提供更及时的更新，也一定程度放宽了采纳标准。
 
@@ -165,10 +165,13 @@
 
 #### 邮件
 
-- [Thunderbird/K-9 Mail](https://github.com/thunderbird/thunderbird-android)
+- [K-9 Mail](https://github.com/thunderbird/thunderbird-android)
   [[F-Droid](https://f-droid.org/packages/com.fsck.k9/)]
   [[网站](https://k9mail.app/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/thunderbird/thunderbird-android?style=flat"></sub>
+- [Thunderbird](https://github.com/thunderbird/thunderbird-android)
+  [[F-Droid](https://f-droid.org/packages/net.thunderbird.android/)]
+  [[网站](https://www.thunderbird.net/)]
 
   <details>
 
@@ -216,9 +219,9 @@
 
   </details>
 
-- [Read You](https://github.com/Ashinch/ReadYou)
+- [Read You](https://github.com/ReadYouApp/ReadYou)
   [[F-Droid](https://f-droid.org/packages/me.ash.reader/)]\*
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Ashinch/ReadYou?style=flat"></sub>
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ReadYouApp/ReadYou?style=flat"></sub>
 
   <details>
 
@@ -241,7 +244,6 @@
   </details>
 
 - [M3U](https://github.com/oxyroid/M3UAndroid)
-  [[F-Droid](https://f-droid.org/packages/com.m3u.androidApp/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/oxyroid/M3UAndroid?style=flat"></sub>
 
   <!-- [FastoTVLite](https://github.com/fastogt/fastotvlite_mobile)
@@ -339,10 +341,10 @@
 
 #### 追剧管理
 
-- [Showly](https://github.com/michaldrabik/showly)
-  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.michaldrabik.showly_oss)]
+- [Showly](https://github.com/trakt/showly)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.michaldrabik.showly2)]
   [[网站](https://www.showlyapp.com/)]
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/michaldrabik/showly?style=flat"></sub>
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/trakt/showly?style=flat"></sub>
 
   <details>
 
@@ -421,7 +423,7 @@
   </details>
 
 - [mpvExtended](https://github.com/marlboro-advance/mpvEx)
-  [[IzzyOnDroid](https://apt.izzysoft.de/packages/app.marlboroadvance.mpvex)]
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/app.marlboroadvance.mpvex)]
   [[网站](https://mpvex.vercel.app/)]
   <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/marlboro-advance/mpvEx?style=flat"></sub>
 
@@ -458,7 +460,7 @@
 
   <summary>很轻量且干净的音乐播放器，拥有透明小部件。</summary><br/>
 
-  基于 [Phonograph](https://github.com/kabouzeid/Phonograph) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kabouzeid/Phonograph?style=flat"></sub>，后者很早停止维护了，但是却是很经典的质感设计音乐播放器，值得怀念。
+  基于 [Phonograph](https://github.com/karimknaebel/Phonograph) <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/karimknaebel/Phonograph?style=flat"></sub>，后者很早停止维护了，但是却是很经典的质感设计音乐播放器，值得怀念。
 
   列表最后面有个 LineageOS 自带音乐播放器，和这个超级像，更加精简。
 
@@ -567,14 +569,14 @@
   集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤，100% Kotlin/Compose Multiplatform，支持云同步观看记录 (Bangumi)。
 
 - [Kazumi](https://github.com/Predidit/Kazumi)
-  [[F-Droid](https://f-droid.org/packages/com.predidit.kazumi)]
-  [[网站](kazumi.app)]\*
+  [[F-Droid](https://f-droid.org/packages/com.predidit.kazumi/)]
+  [[网站](https://kazumi.app/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Predidit/Kazumi?style=flat"></sub>
 
   基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 
 
 - [Anich](https://github.com/Sle2p/AniCh)
-  [[网站](anich.emmmm.eu.org)]\*
+  [[网站](https://anich.emmmm.eu.org/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Sle2p/AniCh?style=flat"></sub>
 
   一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。
@@ -589,6 +591,7 @@
 
 - [Krita](https://github.com/KDE/krita)
   [[F-Droid](https://f-droid.org/packages/org.krita/)]
+  [[网站](https://krita.org/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/KDE/krita?style=flat"></sub>
 
   <details>
@@ -676,6 +679,7 @@
   </details>
 
 - [Photon Camera](https://github.com/eszdman/PhotonCamera)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.particlesdevs.photoncamera)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/eszdman/PhotonCamera?style=flat"></sub>
 
   <details>
@@ -747,6 +751,7 @@
 #### 天气
 
 - [Breezy Weather](https://github.com/breezy-weather/breezy-weather)
+  [独立源](https://breezy-weather.github.io/fdroid-repo/fdroid/repo)
   [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/org.breezyweather)]
   [[F-Droid](https://f-droid.org/packages/org.breezyweather/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/breezy-weather/breezy-weather?style=flat"></sub>
@@ -775,7 +780,6 @@
   </details>
 
 - ~~[Geometric Weather(几何天气)](https://github.com/WangDaYeeeeee/GeometricWeather)
-  [[F-Droid](https://f-droid.org/packages/wangdaye.com.geometricweather/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/WangDaYeeeeee/GeometricWeather?style=flat"></sub>
 
   <details>
@@ -791,7 +795,7 @@
 #### 智能穿戴
 
 - [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge)
-  [[F-Droid](https://f-droid.org/app/nodomain.freeyourgadget.gadgetbridge/)]
+  [[F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/)]
   [[网站](https://gadgetbridge.org/)]
   <sub><img alt="Gitea Last Commit" src="https://img.shields.io/gitea/last-commit/Freeyourgadget/Gadgetbridge?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat"></sub>
 
@@ -892,7 +896,7 @@
   </details>
 
 - [GuessIron](https://github.com/mobeil1/GuessIron)
-  [[F-Droid](https://www.f-droid.org/zh/packages/de.indie42.guessiron/)]
+  [[F-Droid](https://f-droid.org/packages/de.indie42.guessiron/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mobeil1/GuessIron?style=flat"></sub>
 
   <details>
@@ -946,7 +950,7 @@
 #### 办公套件
 
 - [Collabora Office](https://github.com/CollaboraOnline/online)
-  [[独立源](https://www.collaboraoffice.com/releases-en/collabora-office-on-mobiles-supporting-password-protected-documents-and-available-on-f-droid/)]
+  [[独立源](https://www.collaboraoffice.com/downloads/fdroid/repo/)]
   [[网站](https://www.collaboraonline.com/collabora-office-android-ios/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/CollaboraOnline/online?style=flat"></sub>
 
@@ -1025,7 +1029,7 @@
   </details>
 
 - [MJ PDF Reader](https://gitlab.com/mudlej_android/mj_pdf_reader)
-  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.gitlab.mudlej.MjPdfReader)]
+  [[F-Droid](https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/)]
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/mudlej_android%2Fmj_pdf_reader?style=flat"></sub>
 
   <details>
@@ -1062,9 +1066,8 @@
 
   界面美观的电子书阅读软件，提供无缝的跨平台访问（支持 macOS、Windows、Linux、Android、iOS 以及网页端）
 
-- ~~[Pdf Viewer Plus](https://github.com/gokulswam/PdfViewer)
-  [[F-Droid](https://f-droid.org/packages/com.gsnathan.pdfviewer/)]~~
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/gokulswam/PdfViewer?style=flat"></sub>
+- ~~[Pdf Viewer Plus](https://github.com/chxp82q/PdfViewer)~~
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chxp82q/PdfViewer?style=flat"></sub>
 
   <details>
 
@@ -1077,7 +1080,6 @@
   </details>
 
 - ~~[Book Reader](https://gitlab.com/axet/android-book-reader)
-  [[F-Droid](https://f-droid.org/packages/com.github.axet.bookreader/)]~~
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/axet%2Fandroid-book-reader?style=flat"></sub>
 
   <details>
@@ -1092,9 +1094,9 @@
 
 #### 文档扫描
 
-- [OSS Document Scanner](https://github.com/Akylas/OSS-DocumentScanner)
-  [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.akylas.documentscanner)]
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Akylas/OSS-DocumentScanner?style=flat"></sub>
+- [OSS Document Scanner](https://github.com/ossappscollective/OSS-DocumentScanner)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.akylas.documentscanner)]
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ossappscollective/OSS-DocumentScanner?style=flat"></sub>
 
   <details>
 
@@ -1179,9 +1181,9 @@
 
   </details>
 
-- [DeepL](https://github.com/sakusaku3939/DeepLAndroid)
-  [[F-Droid](https://f-droid.org/packages/com.example.deeplviewer/)]
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/sakusaku3939/DeepLAndroid?style=flat"></sub>
+- [DA Translator](https://github.com/sakusaku3939/DA-Translator)
+  [[F-Droid](https://f-droid.org/packages/com.sakusaku3939.datranslator/)]
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sakusaku3939/DA-Translator?style=flat"></sub>
 
   <details>
 
@@ -1228,7 +1230,7 @@
   </details>
 
 - [Kiwix](https://github.com/kiwix/kiwix-android)
-  [[IzzyOndroid](https://apt.izzysoft.de/fdroid/index/apk/org.kiwix.kiwixmobile.standalone)]
+  [[F-Droid](https://f-droid.org/packages/org.kiwix.kiwixmobile.standalone/)]
   [[网站](https://android.kiwix.org/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kiwix/kiwix-android?style=flat"></sub>
 
@@ -1238,7 +1240,7 @@
 
 - [Sky Map](https://github.com/sky-map-team/stardroid)
   [[F-Droid](https://f-droid.org/packages/com.google.android.stardroid/)]
-  [[网站](https://sky-map-team.github.io/stardroid/)]
+  [[网站](https://getskymap.app/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/sky-map-team/stardroid?style=flat"></sub>
 
   <details>
@@ -1254,7 +1256,7 @@
   </details>
 
 - [Stellarium](https://github.com/Stellarium/stellarium)
-  [[网站](https://www.stellarium-labs.com/stellarium-mobile-plus/)]
+  [[网站](https://stellarium.com/products/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Stellarium/stellarium?style=flat"></sub>
 
   <details>
@@ -1275,7 +1277,7 @@
 #### 单位转换
 
 - [Unit Converter Ultimate](https://github.com/physphil/UnitConverterUltimate)
-  [[F-Droid](https://www.f-droid.org/packages/com.physphil.android.unitconverterultimate/)]
+  [[F-Droid](https://f-droid.org/packages/com.physphil.android.unitconverterultimate/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/physphil/UnitConverterUltimate?style=flat"></sub>
 
   <details>
@@ -1411,10 +1413,10 @@
 
   </details>
 
-- [Syncthing-Fork](https://github.com/Catfriend1/syncthing-android)
-  [[F-Droid](https://f-droid.org/packages/com.github.catfriend1.syncthingandroid/)]
+- [Syncthing-Fork](https://github.com/researchxxl/syncthing-android)
+  [[F-Droid](https://f-droid.org/packages/com.github.catfriend1.syncthingfork/)]
   [[网站](https://syncthing.net/)]\*
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Catfriend1/syncthing-android?style=flat"></sub>
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/researchxxl/syncthing-android?style=flat"></sub>
 
   <details>
 
@@ -1428,9 +1430,9 @@
 
 #### 文件加密/隐藏
 
-- [DroidFS](https://forge.chapril.org/hardcoresushi/DroidFS)
+- [DroidFS](https://github.com/hardcore-sushi/DroidFS)
   [[F-Droid](https://f-droid.org/packages/sushi.hardcore.droidfs/)]
-  <sub><img alt="Gitea Last Commit" src="https://img.shields.io/gitea/last-commit/hardcoresushi/DroidFS?gitea_url=https%3A%2F%2Fforge.chapril.org%2F&style=flat"></sub>
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hardcore-sushi/DroidFS?style=flat"></sub>
 
   加密存储文件。
 
@@ -1606,7 +1608,7 @@
 #### 密码
 
 - [Password Store](https://github.com/agrahn/Android-Password-Store)
-  [[F-Droid](https://f-droid.org/en/packages/app.passwordstore.agrahn)]
+  [[F-Droid](https://f-droid.org/packages/app.passwordstore.agrahn/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/agrahn/Android-Password-Store?style=flat"></sub>
 
   <details>
@@ -1650,7 +1652,7 @@
   </details>
 
 - [2fa](https://codeberg.org/979/2fa)
-  [[IzzyOnDroid](https://apt.izzysoft.de/packages/app.ninesevennine.twofactorauthenticator)]
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/app.ninesevennine.twofactorauthenticator)]
   [[网站](https://979.st/)]\*
   <sub><img alt="Gitea Last Commit" src="https://img.shields.io/gitea/last-commit/979/2fa?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat"></sub>
 
@@ -1677,7 +1679,6 @@
   </details>
 
 - ~~[andOTP](https://github.com/andOTP/andOTP)
-  [[F-Droid](https://f-droid.org/packages/org.shadowice.flocke.andotp/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/andOTP/andOTP?style=flat"></sub>
 
   <details>
@@ -1692,9 +1693,9 @@
 
 #### 短信
 
-- [QUIK](https://github.com/octoshrimpy/quik)
-  [[F-Droid](https://f-droid.org/packages/dev.octoshrimpy.quik/)]\*
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/octoshrimpy/quik?style=flat"></sub>
+- [QUIK SMS](https://github.com/quik-sms/quik)
+  [[F-Droid](https://f-droid.org/packages/dev.octoshrimpy.quik.fdroid/)]\*
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/quik-sms/quik?style=flat"></sub>
 
   <details>
 
@@ -1752,7 +1753,6 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
   </details>
 
 - [Call Recorder](https://gitlab.com/axet/android-call-recorder)
-  [[F-Droid](https://f-droid.org/packages/com.github.axet.callrecorder/)]
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/axet%2Fandroid-call-recorder?style=flat"></sub>
 
   <details>
@@ -1776,7 +1776,7 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
 - [App Manager](https://github.com/MuntashirAkon/AppManager)
   [[F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/)]
-  [[网站](https://muntashirakon.github.io/AppManager/)]\*
+  [[网站](https://muntashir.dev/AppManager/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/MuntashirAkon/AppManager?style=flat"></sub>
 
   <details>
@@ -2001,9 +2001,9 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
 #### 语音助手
 
-- [Dicio assistant](https://github.com/Stypox/dicio-android)
+- [Dicio assistant](https://github.com/DicioTeam/dicio-android)
   [[F-Droid](https://f-droid.org/packages/org.stypox.dicio/)]
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Stypox/dicio-android?style=flat"></sub>
+  <sub><img alt="GitHub last commit)" src="https://img.shields.io/github/last-commit/DicioTeam/dicio-android?style=flat"></sub>
 - [RHVoice](https://github.com/RHVoice/RHVoice)
   [[F-Droid](https://f-droid.org/packages/com.github.olga_yakovleva.rhvoice.android/)]
   [[网站](https://rhvoice.org/)]
@@ -2083,6 +2083,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   </details>
 
 - [Apatch](https://github.com/bmax121/APatch)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/me.bmax.apatch)]
   [[网站](https://apatch.dev/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/bmax121/APatch?style=flat"></sub>
 
@@ -2099,6 +2100,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   </details>
 
 - [KernelSU](https://github.com/tiann/KernelSU)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/me.weishu.kernelsu)]
   [[网站](https://kernelsu.org/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/tiann/KernelSU?style=flat"></sub>
 
@@ -2265,7 +2267,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   </details>
 
 - [GitTouch](https://github.com/pd4d10/git-touch)
-  [[F-Droid](https://f-droid.org/packages/io.github.pd4d10.gittouch/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/pd4d10/git-touch?style=flat"></sub>
 
   <details>
@@ -2319,7 +2320,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 更学究的讲，这一类软件叫做“即时通信”（Instant Messaging）。
 
 - [Telegram FOSS](https://github.com/Telegram-FOSS-Team/Telegram-FOSS)
-  [[F-Droid](https://f-droid.org/packages/org.telegram.messenger/)]
   [[网站](https://telegram.org/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Telegram-FOSS-Team/Telegram-FOSS?style=flat"></sub>
 
@@ -2373,7 +2373,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
 - [TRIfA](https://github.com/zoff99/ToxAndroidRefImpl)
   [[F-Droid](https://f-droid.org/packages/com.zoffcc.applications.trifa/)]
-  [[网站](https://tox.zoff.cc/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/zoff99/ToxAndroidRefImpl?style=flat"></sub>
 
   Tox 协议的安卓客户端，不挂后台需要安装 [Tox Notify](https://github.com/zoff99/tox_push_msg_app) 使用 UnifiedPush 推送。
@@ -2381,7 +2380,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 #### 社交平台
 
 - [Infinity for Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit)
-  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/ml.docilealligator.infinityforreddit.patreon)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Docile-Alligator/Infinity-For-Reddit?style=flat"></sub>
 
   Reddit 客户端，F-Droid 上有好几个 Reddit 客户端，这个是我最喜欢的。
@@ -2399,8 +2397,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   著名面向 IT 领域的资讯平台 Hacker News 的客户端，很精巧，用起来很顺手。
 
 - ~~[Twidere X](https://github.com/TwidereProject/TwidereX-Android)
-  [[F-Droid](https://f-droid.org/packages/com.twidere.twiderex/)]
-  [[网站](https://x.twidere.com/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/TwidereProject/TwidereX-Android?style=flat"></sub>
 
   <details>
@@ -2412,7 +2408,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   </details>
 
 - ~~[Fritter](https://github.com/jonjomckay/fritter)
-  [[F-Droid](https://f-droid.org/packages/com.jonjomckay.fritter/)]
   [[网站](https://fritter.cc/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/jonjomckay/fritter?style=flat"></sub>
 
@@ -2449,6 +2444,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 - [Shaft](https://github.com/CeuiLiSA/Pixiv-Shaft)
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/CeuiLiSA/Pixiv-Shaft?style=flat"></sub>
 - [PixEz](https://github.com/Notsfsssf/pixez-flutter)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.perol.pixez)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Notsfsssf/pixez-flutter?style=flat"></sub>
 
   都是 Pixiv 客户端，做的也都不错。
@@ -2485,7 +2481,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   很棒的扫雷游戏，界面漂亮，操作直观。
 
 - [TriPeaks](https://github.com/mimoguz/tripeaks-gdx)
-  [[F-Droid](https://f-droid.org/packages/ogz.tripeaks/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mimoguz/tripeaks-gdx?style=flat"></sub>
 
   像素风格的纸牌游戏，很简单，只有这一种游戏，加进来是因为界面很精致。
@@ -2516,7 +2511,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   目前维护最积极的 2048。
 
 - [Blockinger](https://github.com/vocollapse/Blockinger)
-  ~~[[F-Droid](https://f-droid.org/packages/org.blockinger.game/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/vocollapse/Blockinger?style=flat"></sub>
 
   <details>
@@ -2585,7 +2579,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 #### 棋类
 
 - [Lichess](https://github.com/lichess-org/lichobile)
-  [[F-Droid](https://f-droid.org/packages/org.lichess.mobileapp.free/)]
   [[网站](https://lichess.org/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/lichess-org/lichobile?style=flat"></sub>
 
@@ -2758,6 +2751,8 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
 ### LineageOS 自带
 
+- [Twelve](https://github.com/LineageOS/android_packages_apps_Twelve)(LineageOS 22+)
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LineageOS/android_packages_apps_Twelve?style=flat"></sub>
 - [Eleven](https://github.com/LineageOS/android_packages_apps_Eleven)
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/LineageOS/android_packages_apps_Eleven?style=flat"></sub>
 
@@ -2865,7 +2860,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
 - [Awesome Android Apps](https://github.com/Psyhackological/AAA) 
 
-- ~~[Awesome Android Apps](https://github.com/LinuxCafeFederation/awesome-android)~~ (已 404)
 
 ## 版权
 
@@ -2875,4 +2869,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
 ## Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=xlucn/oh-my-foss-android&type=Timeline)](https://star-history.dera.page/#xlucn/oh-my-foss-android&Timeline)
+[![Star History Chart](https://star-history.dera.page/svg?repos=xlucn/oh-my-foss-android&type=Timeline)](https://simrepo.dera.page/xlucn/oh-my-foss-android?type=timeline)
+
+
