@@ -326,7 +326,7 @@
 #### 追剧管理
 
 - [Showly](https://github.com/trakt/showly)
-  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/c7om.michaldrabik.showly2)]
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.michaldrabik.showly2)]
   [[网站](https://www.showlyapp.com/)]
   <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/trakt/showly?style=flat"></sub>
 
