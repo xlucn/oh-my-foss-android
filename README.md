@@ -148,14 +148,18 @@
 
 - [Iceraven Browser](https://github.com/fork-maintainers/iceraven-browser)\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/fork-maintainers/iceraven-browser?style=flat"></sub>
+- [IronFox](https://gitlab.com/ironfox-oss/IronFox)
+  [[独立源](https://fdroid.ironfoxoss.org/fdroid/repo/)]
+  [[网站](https://ironfoxoss.org/)]\*
+  <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/ironfox-oss/IronFox?style=flat"></sub>
 
   <details>
 
-  <summary>另一个强化版火狐浏览器。</summary><br/>
+  <summary>几个强化版火狐浏览器。</summary><br/>
 
-  默认可添加的扩展更多，支持 about:config，隐私方面应该相当于 Fennec。
+  Iceraven 扩展列表与自定义选项更丰富，支持 about:config，隐私方面应该相当于 Fennec。
 
-  “Iceraven 浏览器结合了 Fenix 的力量和 Fennec 的精神，并向 Netscape Navigator 的伟大传统致敬。”
+  IronFox 是 Mull 的继任者，除了功能扩展，更力求极致隐私和安全，某些设置可能会导致少数网页异常。有点像移动版的 LibreWolf。
 
   </details>
 
@@ -221,6 +225,18 @@
   <summary>同 RSS 订阅软件，Material You 设计风格。</summary><br/>
 
   支持多种订阅方式，定时同步订阅及提醒。
+
+  </details>
+
+- [HomeFeed - RSS Widget](https://github.com/byter11/rss-widget)
+  [[F-Droid](https://f-droid.org/packages/com.byterdevs.rsswidget/)]\*
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/byter11/rss-widget?style=flat"></sub>
+
+  <details>
+
+  <summary>纯小部件式的 RSS 软件，没有主界面。</summary><br/>
+
+  那么多年总算有比较满意的开源 RSS 桌面部件了。
 
   </details>
 
@@ -498,18 +514,15 @@
 
   </details>
 
-- [Noice](https://github.com/trynoice/android-app)
-  [[F-Droid](https://f-droid.org/packages/com.github.ashutoshgngwr.noice/)]
-  [[网站](https://ashutosh.blog/noice/)]
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/trynoice/android-app?style=flat"></sub>
+- [XMSLEEP](https://github.com/Tosencen/XMSLEEP)
+  [[网站](https://tosencen.github.io/XMSLEEP/)]\*
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Tosencen/XMSLEEP?style=flat"></sub>
 
   <details>
 
   <summary>播放白噪音/自然声音。</summary><br/>
 
-  **有付费内容。**
-
-  内置各种共 30+ 种声音，可以自由组合，设置每一种声音的音量，保存为预设。
+  由于 [Noice](https://github.com/trynoice/android-app) <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/trynoice/android-app?style=flat"></sub> 有收费项且似乎不维护了，故更换推荐项目，且有更多额外功能。
 
   </details>
 
@@ -685,6 +698,12 @@
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/deckerst/aves?style=flat"></sub>
 
   Aves 能够处理各种图片和视频，不仅包括常见的 JPEG 和 MP4 格式，还支持多页 TIFF、SVG、旧式 AVI 等更为特殊的格式。
+
+- [Image Toolbox](https://github.com/T8RIN/ImageToolbox)
+  [[F-Droid](https://f-droid.org/packages/ru.tech.imageresizershrinker/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/T8RIN/ImageToolbox?style=flat"></sub>
+
+  功能强大的多合一图像编辑器、AI 工具包和格式转换器。
 
 ### 日常工具
 
@@ -1246,6 +1265,13 @@
 
   </details>
 
+- [Celestia（天际遨游）](https://github.com/celestiamobile/AndroidCelestia/)
+  [[F-Droid](https://f-droid.org/packages/space.celestia.mobilecelestia/)]
+  [[网站](https://celestia.mobi/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/celestiamobile/AndroidCelestia?style=flat"></sub>
+
+  实时 3D 可视化太空。
+
 #### 单位转换
 
 - [Unit Converter Ultimate](https://github.com/physphil/UnitConverterUltimate)
@@ -1480,15 +1506,15 @@
 
   </details>
 
-- [Save Copy（保存副本）](https://github.com/RikkaApps/SaveCopy)
-  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/app.rikka.savecopy)]\*
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/RikkaApps/SaveCopy?style=flat"></sub>
+- [Save Locally](https://github.com/MateusRodCosta/SaveLocally)
+  [[F-Droid](https://f-droid.org/packages/com.mateusrodcosta.apps.share2storage/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/MateusRodCosta/SaveLocally?style=flat"></sub>
 
   <details>
 
   <summary>在打开方式和分享菜单中加入保存副本选项。</summary><br/>
 
-  长久不更新了，但使用没问题。示例：应用内更新时，可选择此选项而不是直接安装，可不授予应用安装权限且保留安装包并手动在文件管理器中安装。
+  [Save Copy](https://github.com/RikkaApps/SaveCopy) [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/app.rikka.savecopy)] <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/RikkaApps/SaveCopy?style=flat"></sub> 长久不更新了，虽然还能正常使用。Save Locally 算是替代品 + 小幅增强，可自定义保存目录。示例：应用内更新时，可选择此选项而不是直接安装，可不授予应用安装权限且保留安装包并手动在文件管理器中安装。
 
   质感文件具有同样的功能，名为“另存为”。
 
@@ -1556,6 +1582,18 @@
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/gitlab/last-commit/proninyaroslav%2Flibretorrent?style=flat"></sub>
 
   一款免费开源的 Android 全能 torrent 客户端。
+
+- [Gopeed](https://github.com/GopeedLab/gopeed)
+  [[网站](https://gopeed.com/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/GopeedLab/gopeed?style=flat"></sub>
+
+  <details>
+
+  <summary>全能多协议下载器，可扩展性强。</summary><br/>
+
+  扩展支持各种网盘下载，常见视频站等等。
+
+  </details>
 
 #### 备份
 
@@ -1727,6 +1765,13 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
   </details>
 
+- [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder)
+  [[F-Droid](https://f-droid.org/packages/com.kitsumed.shizucallrecorder/)]
+  [[网站](https://kitsumed.github.io/ShizuCallRecorder/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kitsumed/ShizuCallRecorder?style=flat"></sub>
+
+  免 root 的通话录音软件（需要 Shizuku）。
+
 #### 应用管理
 
 - [App Manager](https://github.com/MuntashirAkon/AppManager)
@@ -1880,6 +1925,14 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
   自称安卓第一款恶意软件扫描应用。不过，既然都用开源软件了，这个的意义就没那么大了，除非用户依然想胡乱下载其他的东西。
 
   </details>
+
+#### 防火墙
+
+- [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall)
+  [[F-Droid](https://f-droid.org/packages/com.arslan.shizuwall/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/AhmetCanArslan/ShizuWall?style=flat"></sub>
+
+  阻止指定应用联网，免 root 免 VPN（需要 Shizuku）。
 
 #### 电脑连接
 
@@ -2120,8 +2173,18 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   [[F-Droid](https://f-droid.org/packages/com.carriez.flutter_hbb/)]
   [[网站](https://rustdesk.com/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/rustdesk/rustdesk?style=flat"></sub>
+- [HopToDesk](https://gitlab.com/hoptodesk/hoptodesk)
+  [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.hoptodesk.app)]
+  [[网站](https://www.hoptodesk.com/)]\*
+  <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/hoptodesk%2Fhoptodesk?style=flat"></sub>
 
-  开源远程桌面应用，TeamViewer 替代方案。
+  <details>
+
+  <summary>开源远程桌面应用，TeamViewer 替代方案。</summary><br/>
+
+  由于风控政策，Rustdesk 在大陆已基本不可用。如果不考虑自建服务想继续使用公共免费服务，建议换到 HopToDesk。
+
+  </details>
 
 - [WADB](https://github.com/RikkaApps/WADB)
   [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/moe.haruue.wadb)]
@@ -2302,6 +2365,11 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/savoirfairelinux%2Fjami-client-android?gitlab_url=https%3A%2F%2Fgit.jami.net%2F&style=flat"></sub>
 
   加密聊天软件，支持 UnifiedPush。还可以用作 SIP 客户端。
+
+- [Delta Chaton](https://codeberg.org/s1m/delta-chaton)\*
+  <sub><img alt="Gitea Last Commit" src="https://img.shields.io/gitea/last-commit/s1m/delta-chaton?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat"></sub>
+
+  加密聊天软件，基于电子邮件网络。在 [Delta Chat](https://github.com/deltachat/deltachat-android) 的基础上增加了 UnifiedPush 支持。
 
 - [TRIfA](https://github.com/zoff99/ToxAndroidRefImpl)
   [[F-Droid](https://f-droid.org/packages/com.zoffcc.applications.trifa/)]
@@ -2714,6 +2782,74 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   <summary>安卓自带终端，需在开发者选项中开启。已在 18.1 后被废弃。</summary><br/>
 
   这个终端很简单，几乎没有选项，就是单纯地执行命令。这不就是终端的功能吗？
+
+  </details>
+
+### 去 Google 化 \*
+
+一些手机上某些 ROM 确实比 LineageOS 有优势，但大多都内置了 Google 套件，这里列出一些应用以替代 Google 专有软件。[My Google-free Android life](https://lushka.al/posts/my-android-setup/) 这篇文章可供参考。
+
+- [Fossify Phone](https://github.com/FossifyOrg/Phone)
+  [[F-Droid](https://f-droid.org/packages/org.fossify.phone/)]
+  [[网站](https://www.fossify.org/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/FossifyOrg/Phone?style=flat"></sub>
+
+- [Fossify Contacts](https://github.com/FossifyOrg/Contacts)
+  [[F-Droid](https://f-droid.org/packages/org.fossify.contacts/)]
+  [[网站](https://www.fossify.org/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/FossifyOrg/Contacts?style=flat"></sub>
+
+  <details>
+
+  <summary>Fossify 拨号器和通讯录。</summary><br/>
+
+  安装和更新比较方便，AOSP/LineageOS 内置的包需要手动编译或下载安装包。可与 QUIK 一起使用。
+
+  </details>
+
+- [Etar](https://github.com/Etar-Group/Etar-Calendar)
+  [[F-Droid](https://f-droid.org/packages/ws.xsoh.etar/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Etar-Group/Etar-Calendar?style=flat"></sub>
+
+  [LineageOS 自带日历](https://github.com/LineageOS/android_packages_apps_Etar)的上游，为独立项目。
+
+- [CalcYou](https://github.com/you-apps/CalcYou)
+  [[F-Droid](https://f-droid.org/packages/net.youapps.calcyou/)]
+  [[网站](https://you-apps.net/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/you-apps/CalcYou?style=flat"></sub>
+
+  <details>
+
+  <summary>计算器中最简洁的主界面。</summary><br/>
+
+  只有加减乘除，左右滑动可使用高级运算符，附带单位转换器。
+
+  </details>
+
+- [Clock](https://github.com/BlackyHawky/Clock)
+  [[F-Droid](https://f-droid.org/packages/com.best.deskclock/)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/BlackyHawky/Clock?style=flat"></sub>
+
+  界面与 AOSP 别无二致，功能更细化一些。
+
+- [Vanadium System Webview](https://github.com/GrapheneOS/Vanadium)
+  [[下载地址](https://gitlab.com/grapheneos/platform_external_vanadium/-/tree/17/prebuilt/arm64-multilib)]
+  [[网站](https://grapheneos.org/features#vanadium)]\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/GrapheneOS/Vanadium?style=flat"></sub>
+- [Cromite System Webview](https://github.com/uazo/cromite)\*
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/uazo/cromite?style=flat"></sub>
+- [AOSmium System Webview](https://codeberg.org/AXP-OS/app_aosmium)\*
+  <sub><img alt="Gitea Last Commit" src="https://img.shields.io/gitea/last-commit/AXP-OS/app_aosmium?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat"></sub>
+
+  <details>
+
+  <summary>替换系统 Webview，门槛有些高。</summary><br/>
+
+  这里特指替换掉系统的 Google Webview(com.google.android.webview)。需要使用 Xposed 模块 [AnyWebView](https://github.com/neoblackxt/AnyWebView) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/neoblackxt/AnyWebView?style=flat"></sub> 或者 [My WebView](https://github.com/ketikai/MyWebView) <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/ketikai/MyWebView?style=flat"></sub> 来实现。不建议使用模块来安装，某些模块有自动更新功能，使用最新的 WebView 有可能出问题，导致 APP 内 WebView 加载 白屏或异常。
+
+  特别说明 1：AXP-OS 原作者已不幸去世，项目的未来不确定。
+
+  特别说明 2：Vanadium 没有合适的自动更新渠道，下载链接是从 GrapheneOS 官方编译树中提取的。
 
   </details>
 
