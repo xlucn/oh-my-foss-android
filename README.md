@@ -65,7 +65,7 @@
 
   </details>
 
-- [Driod-ify](https://github.com/Droid-ify/client)
+- [Droid-ify](https://github.com/Droid-ify/client)
   [[F-Droid](https://f-droid.org/packages/com.looker.droidify/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Droid-ify/client?style=flat"></sub>
 
@@ -87,7 +87,7 @@
 
   <details>
 
-  <summary>很早期的F-Droid客户端。长时间不更新了，推荐上面 Droid-ify 和 Neo-Store。</summary><br/>
+  <summary>很早期的 F-Droid 客户端。长时间不更新了，推荐上面 Droid-ify 和 Neo-Store。</summary><br/>
 
   F-Droid 第三方客户端，这个很简洁，只有 1M 多，基本功能尚可用，我一直用作官方客户端的替代品。缺点是无法自动和批量安装，每次会弹出安装窗口。
 
@@ -123,7 +123,7 @@
 
   <summary>从源直接获取 Android 应用程序更新。</summary><br/>
 
-  支持的应用源请查看 [Wiki](https://wiki.obtainium.imranr.dev/sources/)，[这里](https://apps.obtainium.imranr.dev/)还有一个 Complex Obtainium Apps 列表。
+  支持的应用源请查看 [Wiki](https://wiki.obtainium.imranr.dev/sources/)，[这里](https://apps.obtainium.imranr.dev/)还有一个 Obtainium Apps 列表。
 
   有相当一部分应用源和应用并不是开源的，注意甄别。
 
@@ -243,7 +243,7 @@
 
   </details>
 
-- [M3U](https://github.com/oxyroid/M3UAndroid)
+- ~~[M3U](https://github.com/oxyroid/M3UAndroid)\*~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/oxyroid/M3UAndroid?style=flat"></sub>
 
   <!-- [FastoTVLite](https://github.com/fastogt/fastotvlite_mobile)
@@ -251,7 +251,7 @@
 
   <details>
 
-  <summary>IPTV 客户端，可以从网络串流观看电视节目。</summary><br/>
+  <summary>已存档。IPTV 客户端，可以从网络串流观看电视节目。</summary><br/>
 
   大家可以自行从网上搜集 IPTV 资源，添加至播放器中，就可以播放了。
 
@@ -262,7 +262,13 @@
   [[网站](https://www.radio-browser.info/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/segler-alex/RadioDroid?style=flat"></sub>
 
-  网络收音机，是 [radio-browser](https://www.radio-browser.info/users) 建议使用的客户端，自带频道列表。
+  <details>
+
+  <summary>网络收音机，是 <a href="https://www.radio-browser.info/users">radio-browser</a> 建议使用的客户端，自带频道列表。</summary><br/>
+
+  缺乏维护。替代品 [Internet Radio](https://github.com/armanmaurya/InternetRadio) [[F-Droid](https://f-droid.org/packages/com.armanmaurya.internetradio/)] <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/armanmaurya/InternetRadio?style=flat"></sub>。[deutsia radio](https://github.com/deutsia/deutsia-radio) [[F-Droid](https://f-droid.org/packages/com.opensource.i2pradio/)] <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/deutsia/deutsia-radio?style=flat"></sub> 更高级一些，还具有 Tor/I2P 电台。
+
+  </details>
 
 - [Transistor（晶体管收音机）](https://codeberg.org/y20k/transistor)
   [[F-Droid](https://f-droid.org/packages/org.y20k.transistor/)]
@@ -295,7 +301,7 @@
 
   需要用户自行寻找后导入，提高了自由度，也让软件本身更加纯净。
 
-  在 Legado 基础上重绘了UI，增加了很多功能。
+  在 Legado 基础上重绘了 UI，增加了很多功能。
 
   </details>
 
@@ -450,7 +456,7 @@
 
 #### 音乐播放
 
-可能是开发难度低，F-Droid 上太多音乐软件了。搜 "music" 关键词，最近更新的都比较好，恕不一一列举。
+可能是开发难度低，F-Droid 上太多音乐软件了。搜“music”关键词，最近更新的都比较好，恕不一一列举。
 
 - [Vinyl](https://github.com/VinylMusicPlayer/VinylMusicPlayer)
   [[F-Droid](https://f-droid.org/packages/com.poupa.vinylmusicplayer/)]
@@ -538,7 +544,7 @@
 
   实际上可以完成上边 Noice 的功能，但软件没有自带任何声音，需要我们自己去下载。
 
-  Issue 中有人推荐了一些“双耳节拍"音频，可以下载尝试：
+  Issue 中有人推荐了一些“双耳节拍”音频，可以下载尝试：
   - https://orangefreesounds.com/binaural-beats/
   - https://archive.org/details/binaural-beats_201904
   - https://musicalhypnosis.com/
@@ -566,20 +572,38 @@
   [[网站](https://animeko.org/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/open-ani/animeko?style=flat"></sub>
 
-  集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤，100% Kotlin/Compose Multiplatform，支持云同步观看记录 (Bangumi)。
+  <details>
+
+  <summary>集找番、追番、看番的一站式弹幕追番平台。</summary><br/>
+
+  云收藏同步（Bangumi），离线缓存，BitTorrent，弹幕云过滤，100% Kotlin/Compose Multiplatform，支持云同步观看记录（Bangumi）。
+
+  </details>
 
 - [Kazumi](https://github.com/Predidit/Kazumi)
   [[F-Droid](https://f-droid.org/packages/com.predidit.kazumi/)]
   [[网站](https://kazumi.app/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Predidit/Kazumi?style=flat"></sub>
 
-  基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 
+  <details>
+
+  <summary>基于自定义规则的番剧采集 APP。</summary><br/>
+
+  支持流媒体在线观看，支持弹幕，支持实时超分辨率。
+
+  </details>
 
 - [Anich](https://github.com/Sle2p/AniCh)
   [[网站](https://anich.emmmm.eu.org/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/Sle2p/AniCh?style=flat"></sub>
 
-  一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。
+  <details>
+
+  <summary>一个支持超分辨率的在线动漫弹幕 APP。</summary><br/>
+
+  多平台，多番剧源，多弹幕，高清无广告。
+
+  </details>
 
 #### 绘画
 
@@ -613,7 +637,7 @@
 
   大概相当于 Windows 上的绘图，貌似要功能更丰富一些。
 
-  **警告** ：2024 年 1 月，PixaPencil 易主，并正在用 Flutter 重写，协议从 GNU GPL v3 切换到了 [PixaPencil's EULA](https://github.com/tomdoeslinux/PixaPencil/blob/main/EULA.txt)。[Reddit](https://www.reddit.com/r/Kotlin/comments/1ce6g74/my_first_kotlin_app_pixapencil_the_perfect_app/) 上的自荐，账号已被 ban，声称用 Kotlin 写的，在 Google Play 发布。真是混乱，是否仍旧真正开源自行甄别吧。客户端均停留在 2022 年的 0.1.8。
+  **警告**：2024 年 1 月，PixaPencil 易主，并正在用 Flutter 重写，协议从 GNU GPL v3 切换到了 [PixaPencil's EULA](https://github.com/tomdoeslinux/PixaPencil/blob/main/EULA.txt)。[Reddit](https://www.reddit.com/r/Kotlin/comments/1ce6g74/my_first_kotlin_app_pixapencil_the_perfect_app/) 上的自荐，账号已被 ban，声称用 Kotlin 写的，在 Google Play 发布。真是混乱，是否仍旧真正开源自行甄别吧。客户端均停留在 2022 年的 0.1.8。
 
   </details>
 
@@ -632,7 +656,7 @@
 
   （2024.02 更新）后来才搞明白，这个软件有 Basic 和 Photos 两个版本。简单地说，如果系统上有 Google Photos，就用 Basic 版；如果没有，就用 Photos 版。这样可以使用相机界面的“相册”按钮打开系统相册。详见 [IzzyOnDroid 页面](https://apt.izzysoft.de/fdroid/index/apk/com.google.android.apps.photos)。
 
-  安装此软件后，大家可以到 [Gcam 的网站](https://www.celsoazevedo.com/files/android/google-camera/links/)寻找适配自己机型版本的 Gcam 和配置文件，简单安装即可。
+  安装此软件后，大家可以到[第三方 Gcam 的网站](https://www.celsoazevedo.com/files/android/google-camera/links/)寻找适配自己机型版本的 Gcam 和配置文件，简单安装即可。
 
   </details>
 
@@ -688,7 +712,7 @@
 
   在 LineageOS 下，其它相机软件照片质量奇差，涂抹到细节全失。另外，像夜景模式、超像素的支持也都有。在功能上是吊打上面两位和 LineageOS 自带相机的。
 
-  更新：这一段的问题应该已经解决，我尝试编译了最新的 git 仓库代码，没有长时间卡顿了，不过没有新版本发布。在此前，打开和切换界面都等数十秒长。有[一个 issue](https://github.com/eszdman/PhotonCamera/issues/54) 说它在扫描设备上所有的照片，不知是不是长时间不响应的原因。
+  更新：这一段的问题应该已经解决，我尝试编译了最新的 git 仓库代码，没有长时间卡顿了，不过没有新版本发布。在此前，打开和切换界面都等数十秒长。有一个 [issue](https://github.com/eszdman/PhotonCamera/issues/54) 说它在扫描设备上所有的照片，不知是不是长时间不响应的原因。
 
   另外，这款软件可能不是默认支持所有设备的，但没找到它支持设备的条件（源代码里有支持列表）。
 
@@ -697,11 +721,17 @@
 #### 图像处理
 
 - [Aves](https://github.com/deckerst/aves)
-  [[F-Droid（Aves Libre）](https://f-droid.org/packages/deckers.thibault.aves.libre/)]
+  [[F-Droid(Aves Libre)](https://f-droid.org/packages/deckers.thibault.aves.libre/)]
   [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/deckers.thibault.aves)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/deckerst/aves?style=flat"></sub>
 
-  Aves 能够处理各种图片和视频，不仅包括常见的 JPEG 和 MP4 格式，还支持多页 TIFF、SVG、旧式 AVI 等更为特殊的格式。
+  <details>
+
+  <summary>能够处理各种格式的图片和视频。</summary><br/>
+
+  不仅包括常见的 JPEG 和 MP4 格式，还支持多页 TIFF、SVG、旧式 AVI 等更为特殊的格式。
+
+  </details>
 
 - [Image Toolbox](https://github.com/T8RIN/ImageToolbox)
   [[F-Droid](https://f-droid.org/packages/ru.tech.imageresizershrinker/)]\*
@@ -737,7 +767,7 @@
 
   <summary>基于 OpenStreetMap 数据的离线地图软件。</summary><br/>
 
-  是 Maps.me 的开源复刻，离线的登山、骑行与导航，主打给驴友们做路线规划。
+  是 Maps.me 的开源复刻，离线的登山、骑行与导航地图，主打给驴友们做路线规划。
 
   </details>
 
@@ -753,7 +783,7 @@
 - [Breezy Weather](https://github.com/breezy-weather/breezy-weather)
   [独立源](https://breezy-weather.github.io/fdroid-repo/fdroid/repo)
   [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/org.breezyweather)]
-  [[F-Droid](https://f-droid.org/packages/org.breezyweather/)]
+  [[F-Droid(Free network sources-only)](https://f-droid.org/packages/org.breezyweather/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/breezy-weather/breezy-weather?style=flat"></sub>
 
   <details>
@@ -762,31 +792,29 @@
 
   因为几何天气维护停滞，Breezy Weather 应运而生，增加了新的功能、提供商，修复了一些 bug。整体上，就是一款更好的几何天气。
 
-  注意二进制版本之间的区别，F-droid 版本去除了非自由网络来源。
+  注意二进制版本之间的区别，F-Droid 版本去除了非自由网络来源。
 
   </details>
 
-- [Pluvia Weather](https://github.com/SpicyChair/pluvia_weather_flutter)
+- ~~[Pluvia Weather](https://github.com/SpicyChair/pluvia_weather_flutter)~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/SpicyChair/pluvia_weather_flutter?style=flat"></sub>
 
   <details>
 
-  <summary>不错的天气软件，界面相当漂亮。</summary><br/>
+  <summary>已存档。不错的天气软件，界面相当漂亮。</summary><br/>
 
   但是使用的 OpenWeatherMap 貌似国内连接很慢，预报也不一定准确。
 
-  更新：早在 2022 年，F-Droid 官方就以检测到 GMS 使用为由下架了这个软件，但是作者并未有意识地使用（见[相关 issue](https://github.com/SpicyChair/pluvia_weather_flutter/issues/56)）。所以现在 F-Droid 上 安装不了了。大家可自行判断，或者干脆使用上面的 Breezy Weather。
+  更新：早在 2022 年，F-Droid 官方就以检测到 GMS 使用为由下架了这个软件，但是作者并未有意识地使用（见相关 [issue](https://github.com/SpicyChair/pluvia_weather_flutter/issues/56)）。所以现在 F-Droid 上 安装不了了。大家可自行判断，或者干脆使用上面的 Breezy Weather。
 
   </details>
 
-- ~~[Geometric Weather(几何天气)](https://github.com/WangDaYeeeeee/GeometricWeather)
+- ~~[Geometric Weather（几何天气）](https://github.com/WangDaYeeeeee/GeometricWeather)~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/WangDaYeeeeee/GeometricWeather?style=flat"></sub>
 
   <details>
 
   <summary>开发已经停滞，建议使用 Breezy Weather。</summary><br/>
-
-  **F-droid 已 404**
 
   用过最好的天气软件之一，媲美很多国内安卓系统的自带天气软件。
 
@@ -805,7 +833,7 @@
 
   无需官方软件，无需创建账号，即可管理你的手环和查看数据。
 
-  最兼容的是小米、Amazfit 等，华为的很多设备也有较好的支持，目前可以比较好地[支持 112 款设备](https://gadgetbridge.org/gadgets/)。对于较新的设备，其中一些由于协议要求，需要安装一次官方软件并获取密钥，相关操作见[官方文档](https://gadgetbridge.org/basics/pairing/huami-xiaomi-server/)。
+  最兼容的是小米、Amazfit 等，华为的很多设备也有较好的支持，目前可以比较好地支持 [112 款设备](https://gadgetbridge.org/gadgets/)。对于较新的设备，其中一些由于协议要求，需要安装一次官方软件并获取密钥，相关操作见[官方文档](https://gadgetbridge.org/basics/pairing/huami-xiaomi-server/)。
 
   就功能来说，可以操作的功能有：健康数据、通知同步、查看天气、来电处理、音乐控制、运动记录、设定闹钟、查找手机、导航显示等。这些对我来说真的足够了，并且几年前的手环就足以支持，成本极低。截至添加条目时，我已经用了 2 个月，感觉非常好用，可以替代官方软件。
 
@@ -813,7 +841,7 @@
 
 #### 自我管理
 
-- [Tasks](https://github.com/tasks/tasks)
+- [Tasks.org](https://github.com/tasks/tasks)
   [[F-Droid](https://f-droid.org/packages/org.tasks/)]
   [[网站](https://tasks.org/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/tasks/tasks?style=flat"></sub>
@@ -857,7 +885,7 @@
   </details>
 
 - ~~[Did I Take My Meds?](https://github.com/CorruptedArk/did-i-take-my-meds)
-  [[F-droid](https://f-droid.org/packages/dev.corruptedark.diditakemymeds/)]~~
+  [[F-Droid](https://f-droid.org/packages/dev.corruptedark.diditakemymeds/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/CorruptedArk/did-i-take-my-meds?style=flat"></sub>
 
   <details>
@@ -869,7 +897,7 @@
   </details>
 
 - [My Expenses（开支助手）](https://github.com/mtotschnig/MyExpenses)
-  [[F-droid](https://f-droid.org/packages/org.totschnig.myexpenses/)]
+  [[F-Droid](https://f-droid.org/packages/org.totschnig.myexpenses/)]
   [[网站](https://www.myexpenses.mobi/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mtotschnig/MyExpenses?style=flat"></sub>
 
@@ -878,7 +906,7 @@
 - [Cashew](https://github.com/jameskokoska/Cashew)\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/jameskokoska/Cashew?style=flat"></sub>
 
-  理财管理工具：webapp、IOS、Android多平台，支持csv格式的数据导入及导出。
+  理财管理工具：webapp、IOS、Android 多平台，支持 csv 格式的数据导入及导出。
 
 #### 小工具
 
@@ -932,16 +960,18 @@
 
   声音频谱分析。
 
-- [Bluetooth Remote（蓝牙遥控器）](https://gitlab.com/Atharok/BtRemote)
+- [Bluetooth Remote （蓝牙遥控器）](https://gitlab.com/Atharok/BtRemote)
   [[F-Droid](https://f-droid.org/packages/com.atharok.btremote/)]
   [[网站](https://atharok.gitlab.io/site/projects/bt-remote/)]\*
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/Atharok%2FBtRemote?style=flat"></sub>
 
   <details>
 
-  <summary>顾名思义，有键鼠功能，适合在 TV 系统上临时使用。</summary><br/>
+  <summary>顾名思义，有键鼠功能，似乎专为 Android TV 开发。</summary><br/>
 
-  可以作为 Bluetooth Keyboard & Mouse (io.appground.blek) 的下位替代。在低版本系统上可能有些小问题（已测试 Android 5）。
+  可以作为 Bluetooth Keyboard & Mouse(io.appground.blek) 的下位替代。
+
+  二次开发版本 [Bluetooth Remote](https://github.com/jqssun/android-bt-remote) [[F-Droid](https://f-droid.org/packages/io.github.jqssun.btremote/)] <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/jqssun/android-bt-remote?style=flat"></sub>，适配更多系统。
 
   </details>
 
@@ -988,7 +1018,7 @@
 
   <summary>著名的跨平台笔记软件，可借助第三方云服务进行能够同步。</summary><br/>
 
-  笔记应用：支持Markdown、"offline first" 但可以通过端到端加密与各种云服务（包括 Nextcloud、Dropbox、OneDrive）进行安全同步，支持 Windows、Linux、macOS、Android 和 iOS 平台。
+  笔记应用：支持 Markdown、“offline first”，但可以通过端到端加密与各种云服务（包括 Nextcloud、Dropbox、OneDrive）进行安全同步，支持 Windows、Linux、macOS、Android 和 iOS 平台。
 
   </details>
 
@@ -1007,7 +1037,7 @@
 
   <summary>不多见的开源手写笔记软件。</summary><br/>
 
-  ~~我没有安卓平板，不知道实际体验如何。~~ 我在两个安卓设备上体验了：一个装了 LineageOS 18 的三星 Note 4（即第三方系统 + 第三方软件），另一个是官方系统的三星 Tab A 9.7。和原装系统下的自带笔记相比，延迟差不多（但本来就很高）,也支持压感。
+  ~~我没有安卓平板，不知道实际体验如何。~~ 我在两个安卓设备上体验了：一个装了 LineageOS 18 的三星 Note 4（即第三方系统 + 第三方软件），另一个是官方系统的三星 Tab A 9.7。和原装系统下的自带笔记相比，延迟差不多（但本来就很高），也支持压感。
 
   想在纯开源的环境下体验手写笔记，在目前 Saber 是一个很不错的选择。
 
@@ -1028,7 +1058,7 @@
 
   </details>
 
-- [MJ PDF Reader](https://gitlab.com/mudlej_android/mj_pdf_reader)
+- [MJ PDF](https://gitlab.com/mudlej_android/mj_pdf_reader)
   [[F-Droid](https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/)]
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/mudlej_android%2Fmj_pdf_reader?style=flat"></sub>
 
@@ -1064,31 +1094,31 @@
   [[网站](https://readest.com/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/readest/readest?style=flat"></sub>
 
-  界面美观的电子书阅读软件，提供无缝的跨平台访问（支持 macOS、Windows、Linux、Android、iOS 以及网页端）
+  <details>
+
+  <summary>界面美观的电子书阅读软件，提供无缝的跨平台访问。</summary><br/>
+
+  支持 macOS、Windows、Linux、Android、iOS 以及网页端。
 
 - ~~[Pdf Viewer Plus](https://github.com/chxp82q/PdfViewer)~~
   <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chxp82q/PdfViewer?style=flat"></sub>
 
   <details>
 
-  <summary>已停止开发，建议使用 MJ PDF Reader。</summary><br/>
-
-  **源码已存档：20240204 / F-droid 已 404** 
+  <summary>已存档，建议使用 MJ PDF Reader。</summary><br/>
 
   开源的同类软件 UI 都不怎么样，这个算是很好的了，期待和谷歌 PDF 阅读器差不多的开源版本出现。
 
   </details>
 
-- ~~[Book Reader](https://gitlab.com/axet/android-book-reader)
+- ~~[Book Reader](https://gitlab.com/axet/android-book-reader)~~
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/axet%2Fandroid-book-reader?style=flat"></sub>
 
   <details>
 
   <summary>电子书阅读软件，似乎已停止开发。</summary><br/>
 
-  **F-droid 已 404** 
-
-  比上面的Librera Reader更简陋一些，但也可以用。试了一个eupb，排版不太好。
+  比上面的 Librera Reader 更简陋一些，但也可以用。试了一个 eupb，排版不太好。
 
   </details>
 
@@ -1100,7 +1130,7 @@
 
   <details>
 
-  <summary>文档扫描和OCR。整体上看，要比 OpenScan 好很多。</summary><br/>
+  <summary>文档扫描和 OCR。整体上看，要比 OpenScan 好很多。</summary><br/>
 
   之前只有下面的 OpenScan 做的不错，但是 2023 年底突然出现了一个更好的 OSS Document Scanner。
 
@@ -1108,7 +1138,7 @@
 
   当然这个软件目前正处于初期快速迭代的阶段，后续肯定还会有更多的功能实现和 bug 修复。我贡献了很粗糙的中文翻译，应该会在接下来 1、2 个版本加入。
 
-  新增了OCR功能。
+  新增了 OCR 功能。
 
   </details>
 
@@ -1119,9 +1149,9 @@
 
   <details>
 
-  <summary>文档扫描和OCR，也比较优秀。</summary><br/>
+  <summary>文档扫描和 OCR，也比较优秀。</summary><br/>
 
-  能够自动检测文档边界、自动裁切、加强对比度、利用Tesseract的OCR文字识别。
+  能够自动检测文档边界、自动裁切、加强对比度、利用 Tesseract 的 OCR 文字识别。
 
   </details>
 
@@ -1165,7 +1195,7 @@
 
   <summary>支持很多词典，可以在官网找到相应下载链接。</summary><br/>
 
-  可惜作者不愿意将界面更新为早已成为主流的质感设计（见[此 issue](https://github.com/itkach/aard2-android/issues/72)），因此界面很老旧。
+  可惜作者不愿意将界面更新为早已成为主流的质感设计（见此 [issue](https://github.com/itkach/aard2-android/issues/72)），因此界面很老旧。
 
   </details>
 
@@ -1187,7 +1217,7 @@
 
   <details>
 
-  <summary>翻译软件，基于 DeepL 的翻译引擎，支持选中文字翻译。</summary><br/>
+  <summary>翻译软件，基于 DeepL 的翻译引擎，支持划词翻译。</summary><br/>
 
   这个是把网页版包装成了一个轻量的应用。
 
@@ -1195,10 +1225,10 @@
 
 - [Translate You](https://github.com/you-apps/TranslateYou)
   [[F-Droid](https://f-droid.org/packages/com.bnyro.translate/)]
-  [[网站](https://you-apps.net/)]
+  [[网站](https://you-apps.net/)]\*
   <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/you-apps/TranslateYou?style=flat"></sub>
 
-  MD3 设计，可同时使用多个翻译引擎，同样支持选中文字翻译。
+  MD3 设计，可同时使用多个翻译引擎，同样支持划词翻译。
 
 #### 数学工具
 
@@ -1234,11 +1264,11 @@
   [[网站](https://android.kiwix.org/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/kiwix/kiwix-android?style=flat"></sub>
 
-  Kiwix是一个网路内容的离线阅读器，主要目的是在离线状况使用维基百科。
+  Kiwix 是一个网路内容的离线阅读器，主要目的是在离线状况使用维基百科。
 
 #### 星图
 
-- [Sky Map](https://github.com/sky-map-team/stardroid)
+- [Sky Map（天空地图）](https://github.com/sky-map-team/stardroid)
   [[F-Droid](https://f-droid.org/packages/com.google.android.stardroid/)]
   [[网站](https://getskymap.app/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/sky-map-team/stardroid?style=flat"></sub>
@@ -1247,7 +1277,7 @@
 
   <summary>星图软件，让你上知天文。</summary><br/>
 
-  2026.06 注：自2024年底已恢复正常更新。
+  2026.06 注：自 2024 年底已恢复正常更新。
 
   2023.12 注：更新减缓，推荐用 Stellarium，虽然没有经过 F-Droid/IzzyOnDroid 发布，但也算是开源吧。
 
@@ -1306,14 +1336,14 @@
 
   </details>
 
-- [Fcitx5 for Android（小企鹅输入法5）](https://github.com/fcitx5-android/fcitx5-android)
+- [Fcitx5 for Android（小企鹅输入法）](https://github.com/fcitx5-android/fcitx5-android)
   [[F-Droid](https://f-droid.org/packages/org.fcitx.fcitx5.android/)]
   [[网站](https://fcitx5-android.github.io/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/fcitx5-android/fcitx5-android?style=flat"></sub>
 
   <details>
 
-  <summary>支持拼音，特点是对小白用户友好，和谷歌的 Gboard 很像。</summary><br/>
+  <summary>支持拼音的输入法，特点是对小白用户友好，和谷歌的 Gboard 很像。</summary><br/>
 
   在它出现之前，开源的安卓拼音输入法应该只有同文输入法（见下）。
 
@@ -1337,7 +1367,7 @@
 
   </details>
 
-- [Stroke Input Method（笔划输入法）](https://github.com/stroke-input/stroke-input-android)
+- [Stroke Input Method（筆畫輸入法）](https://github.com/stroke-input/stroke-input-android)
   [[F-Droid](https://f-droid.org/packages/io.github.yawnoc.strokeinput/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/stroke-input/stroke-input-android?style=flat"></sub>
 
@@ -1409,7 +1439,7 @@
 
   <summary>文件同步/网盘客户端，是国内开发的，需要自己搭服务器。</summary><br/>
 
-  我们学校用它做了一个 box，访问起来很方便：) 。
+  我们学校用它做了一个 box，访问起来很方便:)。
 
   </details>
 
@@ -1482,7 +1512,7 @@
 #### 分享
 
 - [LocalSend](https://github.com/localsend/localsend)
-  [[F-droid](https://f-droid.org/packages/org.localsend.localsend_app/)]
+  [[F-Droid](https://f-droid.org/packages/org.localsend.localsend_app/)]
   [[网站](https://localsend.org/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/localsend/localsend?style=flat"></sub>
 
@@ -1581,7 +1611,7 @@
 
 - [LibreTorrent](https://gitlab.com/proninyaroslav/libretorrent)
   [[F-Droid](https://f-droid.org/packages/org.proninyaroslav.libretorrent/)]\*
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/gitlab/last-commit/proninyaroslav%2Flibretorrent?style=flat"></sub>
+  <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/proninyaroslav%2Flibretorrent?style=flat"></sub>
 
   一款免费开源的 Android 全能 torrent 客户端。
 
@@ -1603,7 +1633,7 @@
   [[F-Droid](https://f-droid.org/packages/com.machiav3lli.backup/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/NeoApplications/Neo-Backup?style=flat"></sub>
 
-  备份软件（原名 OAndBackupX），可以备份任何东西，需要 root。
+  备份软件（原名 OAndBackupX），可以备份任何东西（需要 root）。
 
 #### 密码
 
@@ -1613,9 +1643,9 @@
 
   <details>
 
-  <summary>密码管理和自动填充软件，源自Linux平台的pass工具。</summary><br/>
+  <summary>密码管理和自动填充软件，源自 Linux 平台的 pass 工具。</summary><br/>
 
-  **原[项目](https://github.com/android-password-store/Android-Password-Store)已停止开发，但此fork目前活跃。**
+  **[原项目](https://github.com/android-password-store/Android-Password-Store)已停止开发，但此 fork 目前活跃。**
 
   要先了解 Linux 平台上的 [password store](https://www.passwordstore.org/) 才能用，这个是安卓客户端。
 
@@ -1658,7 +1688,7 @@
 
   双重验证（2FA）客户端，支持 HOTP 和 TOTP。
 
-- [Aegis](https://github.com/beemdevelopment/Aegis)
+- [Aegis Authenticator](https://github.com/beemdevelopment/Aegis)
   [[F-Droid](https://f-droid.org/packages/com.beemdevelopment.aegis/)]
   [[网站](https://getaegis.app/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/beemdevelopment/Aegis?style=flat"></sub>
@@ -1678,14 +1708,12 @@
 
   </details>
 
-- ~~[andOTP](https://github.com/andOTP/andOTP)
+- ~~[andOTP](https://github.com/andOTP/andOTP)~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/andOTP/andOTP?style=flat"></sub>
 
   <details>
 
-  <summary>双重验证（2FA）或者一次性密码（OTP）客户端。</summary><br/>
-
-  **源码已存档，F-droid 已 404**
+  <summary>已存档。双重验证（2FA）或者一次性密码（OTP）客户端。</summary><br/>
 
   OTP 就是很多网站登录时出于安全性设置的 6 位数动态验证码。
 
@@ -1719,7 +1747,7 @@
 LineageOS 中，录音功能按照不同国家的法律对电话录音的规定设置了与否启用。
 比如，在地区设置为我国，录音按钮就会显示；而设置在美国，则打电话的时候没有录音按钮。
 为此，LineageOS 团队（亦或是更早的开发者）调研了几乎每一个国家的法律，逐一做出了判断，
-相关源代码可见 [这里](https://github.com/LineageOS/android_packages_apps_Dialer/blob/lineage-22.1/java/com/android/dialer/callrecord/res/xml/call_record_states.xml)。
+相关源代码可见[这里](https://github.com/LineageOS/android_packages_apps_Dialer/blob/lineage-22.1/java/com/android/dialer/callrecord/res/xml/call_record_states.xml)。
 其中列举了针对所有国家地区决定开启这项功能与否的理由，并附所参考法律文件的链接，可谓用心良苦。
 
 </details>
@@ -1729,7 +1757,7 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
   <details>
 
-  <summary>这是一款很简洁、积极开发的通话录音软件，做的非常好。</summary><br/>
+  <summary>这是一款很简洁、积极开发的通话录音软件，做的非常好（需要 root）。</summary><br/>
 
   软件只有一个设置界面，只管录音后保存。对于以保存的录音，可以用其他任何方式访问音频文件。
   比如，可以用下面的 BCR-GUI 软件查看和管理这个软件保存的通话录音。是不是有种 UNIX 哲学在里面呀？
@@ -1811,7 +1839,7 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
   <details>
 
-  <summary>更改应用的显示语言，需要 Android 13+ 和 Shizuku。</summary><br/>
+  <summary>更改应用的显示语言（需要 Android 13+ 和 Shizuku）。</summary><br/>
 
   虽然使用条件苛刻，但值得一用。有些应用只有简/繁其中一种翻译，且没有适配 Android 13 新增的在应用设置中选择语言的特性。此应用可对指定应用伪装系统语言，以达到改变应用内语言的目的。
 
@@ -1885,7 +1913,7 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
   <details>
 
-  <summary>定制系统界面，需要 root。</summary><br/>
+  <summary>定制系统界面（需要 root）。</summary><br/>
 
   不要被名字骗了，这个软件不仅可以改变图标，还可以修改很多系统界面的图标、颜色、形状和风格。如果用 Linux 的朋友，可以把这个软件所达到的自由度类比为 GTK/Qt 主题。
 
@@ -1920,7 +1948,7 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
   <summary>恶意软件扫描应用，已由 fork 项目接手。</summary><br/>
 
-  母项目 DivestOS 终止后，旗下所有项目都停止开发。原项目 [Hypatia](https://gitlab.com/divested-mobile/hypatia) [[F-Droid](https://f-droid.org/packages/us.spotco.malwarescanner/)] <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/divested-mobile%2Fhypatia?style=flat"></sub>
+  母项目 DivestOS 终止后，旗下所有项目都停止开发。原项目 [Hypatia](https://gitlab.com/divested-mobile/hypatia) [[F-Droid](https://f-droid.org/packages/us.spotco.malwarescanner/)] <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/divested-mobile%2Fhypatia?style=flat"></sub>。
 
   自称安卓第一款恶意软件扫描应用。不过，既然都用开源软件了，这个的意义就没那么大了，除非用户依然想胡乱下载其他的东西。
 
@@ -2021,9 +2049,9 @@ LineageOS 中，录音功能按照不同国家的法律对电话录音的规定�
 
 #### 统一推送（[UnifiedPush](https://unifiedpush.org/)）
 
-UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具。[已适配的应用列表。](https://unifiedpush.org/users/apps/)
+UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具。官方列出的已适配的应用列表在[这里](https://unifiedpush.org/users/apps/)。
 
-- [Ntfy](https://github.com/binwiederhier/ntfy-android)
+- [ntfy](https://github.com/binwiederhier/ntfy-android)
   [[F-Droid](https://f-droid.org/packages/io.heckel.ntfy/)]
   [[网站](https://ntfy.sh/)]
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/binwiederhier/ntfy-android?style=flat"></sub>
@@ -2041,13 +2069,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   [[网站](https://github.com/mozilla-services/autopush-rs)]\*
   <sub><img alt="Gitea Last Commit" src="https://img.shields.io/gitea/last-commit/Sunup/android?gitea_url=https%3A%2F%2Fcodeberg.org&style=flat"></sub>
 
-  <details>
-
-  <summary>基于 Mozilla Autopush 的网络推送服务。</summary><br/>
-
-  项目刚起步，适配的应用寥寥无几。
-
-  </details>
+  基于 Mozilla Autopush 的网络推送服务。
 
 - [gCompat-UP](https://codeberg.org/UnifiedPush/fcm-distributor)
   [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/org.unifiedpush.distributor.fcm)]\*
@@ -2091,11 +2113,11 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   <summary>内核层 root 方案，更加免疫探测。</summary><br/>
 
-  在使用 Magisk 时，经常出现一些应用（如一些银行APP）因检测到 root 环境而无法正常使用。Apatch 的方案则可以免疫这些检测。
+  在使用 Magisk 时，经常出现一些应用（如一些银行 APP）因检测到 root 环境而无法正常使用。Apatch 的方案则可以免疫这些检测。
 
-  另一个使用 Apatch 的理由是其安装支持用 adb sideload 把 APK 包直接刷入手机。Magisk 早期也支持，但已经不再维护，目前仅建议使用修补boot镜像、通过 fastboot 刷入的方式。
+  另一个使用 Apatch 的理由是其安装支持用 adb sideload 把 APK 包直接刷入手机。Magisk 早期也支持，但已经不再维护，目前仅建议使用修补 boot 镜像、通过 fastboot 刷入的方式。
 
-  注意 Apatch 需要 Linux 内核在3.18及以上，一些老设备可能无法支持。
+  注意 Apatch 需要 Linux 内核在 3.18 及以上，一些老设备可能无法支持。
 
   </details>
 
@@ -2110,7 +2132,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   内核层 root 方案，因此隐蔽性也很好。看起来像是未来的 root 方案。
 
-  KernelSU 仅原生支持5.10及以上的内核，因此目前来说仅有近几年的新机型。普及程度暂时不及 Magisk。
+  KernelSU 仅原生支持 5.10 及以上的内核，因此目前来说仅有近几年的新机型。普及程度暂时不及 Magisk。
 
   </details>
 
@@ -2194,7 +2216,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   <details>
 
-  <summary>无线 ADB，需要 root。</summary><br/>
+  <summary>无线 ADB（需要 root）。</summary><br/>
 
   虽然安卓在开发者选项中也可以开启“无线调试”，但这里开启的端口是随机的，明显是出于安全考虑。如果你所在网络没有那么危险，这款应用可以在固定的、也是默认的 5555 端口开启无线调试，因此电脑使用 adb 时无需输入端口信息即可连接。
 
@@ -2226,7 +2248,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   Termux 有自己的包管理，你可以像使用任何 Linux 系统一样使用这个终端，安装软件等都是可以的。
 
-  不过，我自己之前没有收纳这个软件，现在经推荐才加入进来，原因就是它并不适合一般用户，明显是为极客用户而生的。更麻烦的是，貌似 Termux 在 Android 12+ [有被系统杀掉进程](https://github.com/termux/termux-app/issues/2366) 的问题，解决这个问题又是需要折腾系统（如果愿意使用 Tasker，这个问题可以使用 [Termux:Tasker](https://f-droid.org/packages/com.termux.tasker/) 解决，LineageOS 20 用此方法在 Termux 中开机启动后自动挂代理，几乎未被系统杀死过）。总之，我认为想玩 Linux 的话，最佳办法是在真机或虚拟机里安装 Linux 系统，Termux 的使用场景真的比较有限。
+  不过，我自己之前没有收纳这个软件，现在经推荐才加入进来，原因就是它并不适合一般用户，明显是为极客用户而生的。更麻烦的是，貌似 Termux 在 Android 12+ 有[被系统杀掉进程](https://github.com/termux/termux-app/issues/2366) 的问题，解决这个问题又是需要折腾系统（如果愿意使用 Tasker，这个问题可以使用 [Termux:Tasker](https://f-droid.org/packages/com.termux.tasker/) 解决，LineageOS 20 用此方法在 Termux 中开机启动后自动挂代理，几乎未被系统杀死过）。总之，我认为想玩 Linux 的话，最佳办法是在真机或虚拟机里安装 Linux 系统，Termux 的使用场景真的比较有限。
 
   </details>
 
@@ -2237,7 +2259,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   [[网站](https://emanuele-f.github.io/PCAPdroid/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/emanuele-f/PCAPdroid?style=flat"></sub>
 
-  Android 抓包工具，可[配合 Wireshark](https://emanuele-f.github.io/PCAPdroid/advanced_features#45-pcapdroid-trailer) 使用。
+  Android 抓包工具，可配合 [Wireshark](https://emanuele-f.github.io/PCAPdroid/advanced_features#45-pcapdroid-trailer) 使用。
 
 #### Git 及平台客户端
 
@@ -2271,7 +2293,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   <details>
 
-  <summary>很多 git 托管平台的客户端，比如 GitHub，GitLab 等。</summary><br/>
+  <summary>商店中已消失。很多 git 托管平台的客户端，比如 GitHub，GitLab 等。</summary><br/>
 
   注意不是 git 客户端，没发现很好的 git 客户端。
 
@@ -2372,7 +2394,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
   加密聊天软件，基于电子邮件网络。在 [Delta Chat](https://github.com/deltachat/deltachat-android) 的基础上增加了 UnifiedPush 支持。
 
 - [TRIfA](https://github.com/zoff99/ToxAndroidRefImpl)
-  [[F-Droid](https://f-droid.org/packages/com.zoffcc.applications.trifa/)]
+  [[F-Droid](https://f-droid.org/packages/com.zoffcc.applications.trifa/)]\*
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/zoff99/ToxAndroidRefImpl?style=flat"></sub>
 
   Tox 协议的安卓客户端，不挂后台需要安装 [Tox Notify](https://github.com/zoff99/tox_push_msg_app) 使用 UnifiedPush 推送。
@@ -2396,16 +2418,10 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   著名面向 IT 领域的资讯平台 Hacker News 的客户端，很精巧，用起来很顺手。
 
-- ~~[Twidere X](https://github.com/TwidereProject/TwidereX-Android)
+- ~~[Twidere X](https://github.com/TwidereProject/TwidereX-Android)~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/TwidereProject/TwidereX-Android?style=flat"></sub>
 
-  <details>
-
-  <summary>Twitter 客户端，开源中最佳，没有之一。似乎已死。</summary><br/>
-
-  **F-droid & Google Play 均已 404**
-
-  </details>
+  Twitter 客户端，开源中最佳，没有之一。已阵亡。
 
 - ~~[Fritter](https://github.com/jonjomckay/fritter)
   [[网站](https://fritter.cc/)]~~
@@ -2449,10 +2465,10 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   都是 Pixiv 客户端，做的也都不错。
 
-- [Hentoid](https://github.com/avluis/Hentoid)
+- ~~[Hentoid](https://github.com/avluis/Hentoid)~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/avluis/Hentoid?style=flat"></sub>
 
-  奇怪漫画网站的客户端，可以下载漫画。
+  已被版权炮。奇怪漫画网站的客户端，可以下载漫画。
 
 ### 游戏
 
@@ -2480,10 +2496,10 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   很棒的扫雷游戏，界面漂亮，操作直观。
 
-- [TriPeaks](https://github.com/mimoguz/tripeaks-gdx)
+- ~~[TriPeaks](https://github.com/mimoguz/tripeaks-gdx)~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/mimoguz/tripeaks-gdx?style=flat"></sub>
 
-  像素风格的纸牌游戏，很简单，只有这一种游戏，加进来是因为界面很精致。
+  已存档。像素风格的纸牌游戏，很简单，只有这一种游戏，加进来是因为界面很精致。
 
 - [Apple Flinger](https://gitlab.com/ar-/apple-flinger)
   [[F-Droid](https://f-droid.org/packages/com.gitlab.ardash.appleflinger.android/)]
@@ -2517,8 +2533,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   <summary>俄罗斯方块。很久很久很久没更新了，但是还可以用。</summary><br/>
 
-  **F-droid 已 404**
-
   即便很老，但玩起来很顺手，反应灵敏，比较严格的经典规则，我认为高手也能玩的很舒服。也比较无奈，竟然没有较新的开源俄罗斯方块。
 
   小提示：可以用上面的 Lemuroid 下载 Nintendo 原版 ROM（1991 年）玩原汁原味的俄罗斯方块。不过可能有点延迟，不灵敏。
@@ -2531,7 +2545,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   <details>
 
-  <summary>经推荐发现的另一款开源俄罗斯方块，更加新一些。</summary>_
+  <summary>经推荐发现的另一款开源俄罗斯方块，更加新一些。</summary><br/>
 
   操作体验上与 Blockinger 不同，支持手势操作，有过渡动画。有一些新版俄罗斯方块的操作，比如 hold。
 
@@ -2578,13 +2592,13 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
 #### 棋类
 
-- [Lichess](https://github.com/lichess-org/lichobile)
-  [[网站](https://lichess.org/)]
+- ~~[Lichess](https://github.com/lichess-org/lichobile)
+  [[网站](https://lichess.org/)]~~
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/lichess-org/lichobile?style=flat"></sub>
 
   <details>
 
-  <summary>在线国际象棋对弈应用。</summary><br/>
+  <summary>已存档。在线国际象棋对弈应用。</summary><br/>
 
   这方面真的希望国内做出一些比较开放的棋类对弈平台，给开源应用提供一些可能性。
 
@@ -2665,7 +2679,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   </details>
 
-- [Xeonjia：寒冰之旅](https://gitlab.com/deepdaikon/Xeonjia)
+- [Xeonjia:Ice Adventures（寒冰之旅）](https://gitlab.com/deepdaikon/Xeonjia)
   [[F-Droid](https://f-droid.org/packages/xyz.deepdaikon.xeonjia/)]
   <sub><img alt="GitLab Last Commit" src="https://img.shields.io/gitlab/last-commit/deepdaikon%2FXeonjia?style=flat"></sub>
 
@@ -2753,7 +2767,7 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
 - [Twelve](https://github.com/LineageOS/android_packages_apps_Twelve)(LineageOS 22+)
   <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LineageOS/android_packages_apps_Twelve?style=flat"></sub>
-- [Eleven](https://github.com/LineageOS/android_packages_apps_Eleven)
+- [Eleven](https://github.com/LineageOS/android_packages_apps_Eleven)(LineageOS 21-)
   <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/LineageOS/android_packages_apps_Eleven?style=flat"></sub>
 
   LineageOS 自带的音乐软件，基本功能都到位了，我就没有再用第三方音乐软件。
@@ -2859,7 +2873,6 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 - [Cool FOSS Android Apps](https://github.com/albertomosconi/foss-apps)
 
 - [Awesome Android Apps](https://github.com/Psyhackological/AAA) 
-
 
 ## 版权
 
