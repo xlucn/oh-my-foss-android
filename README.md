@@ -483,6 +483,18 @@
   [[网站](https://retromusic.app/)]
   <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RetroMusicPlayer/RetroMusicPlayer?style=flat"></sub>
 
+- [Mooziac](https://github.com/shirkeharsh/mooziac)
+  [[网站](https://mooziac.pages.dev/)]
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shirkeharsh/mooziac?style=flat"></sub>
+
+  <details>
+
+  <summary>原生 Jetpack Compose 打造的 YouTube Music 与 4K YouTube 客户端，无广告、零遥测。</summary><br/>
+
+  支持同步歌词、SponsorBlock 自动跳过赞助片段、Listen Along 一起听房间与本地音频播放。
+
+  </details>
+
   <details>
 
   <summary>很漂亮的音乐播放软件。F-Droid 版本已移除内购。</summary><br/>
