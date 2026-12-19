@@ -859,10 +859,10 @@
 
 #### 小工具
 
-- [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next)
-  [[Release](https://github.com/chongyangzhang92-hub/Sol-Next/releases/tag/v0.1.0-beta)]
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go)
+  [[Release](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.1.0-beta)]
   [[网站](https://chongyangzhang92-hub.github.io/Sol-Next/)]
-  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/chongyangzhang92-hub/Sol-Next?style=flat"></sub>
+  <sub><img alt="GitHub last commit (branch)" src="https://img.shields.io/github/last-commit/chongyangzhang92-hub/codex-go?style=flat"></sub>
 
   <details>
 
