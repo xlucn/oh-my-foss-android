@@ -395,6 +395,18 @@
 
 #### 视频播放
 
+* [猫窝 Meow](https://github.com/upchr/meow)
+  [[网站](https://upchr.github.io/meow/)]
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/upchr/meow?style=flat"></sub>
+
+  <details>
+
+  <summary>跨端影视客户端，手机、电脑、电视、NAS 同源同进度；GPL-3.0。</summary><br/>
+
+  与纯本地播放器不同，猫窝把「源包 + 配置 + 片库」收在一个后端里：导入 TVBox / Fongmi / CatVod 源包即可聚合搜索、在线播放，也带弹幕、直播、投屏与自己的海报墙片库；飞牛 fnOS 有原生套件（fpk），其余端连同一个后端即同源同进度。项目不自带内容源，由用户自行导入。
+
+  </details>
+
 - [VLC](https://code.videolan.org/videolan/vlc-android)
   [[F-Droid](https://f-droid.org/packages/org.videolan.vlc/)]
   [[网站](https://www.videolan.org/vlc/download-android.html)]
