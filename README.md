@@ -975,6 +975,12 @@
 
   </details>
 
+- [yoio](https://github.com/bitchballout/yoio-bot)
+  [[网站](https://yoio.is-a.bot)]\*
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bitchballout/yoio-bot?style=flat"></sub>
+
+  巴西开源聊天机器人，无 AI、无语言模型，基于规则并从对话中学习。开发有 AI 辅助，项目本身不使用 AI/LLM。
+
 ### 学习办公
 
 #### 办公套件
