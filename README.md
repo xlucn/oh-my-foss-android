@@ -2222,6 +2222,18 @@ UnifiedPush 是一套可以让用户选择推送通知方式的规范和工具�
 
   </details>
 
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)
+  [[网站](https://codenomad.neuralnomadsai.org/)]
+  <sub><img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/NeuralNomadsAI/CodeNomad?style=flat"></sub>
+
+  <details>
+
+  <summary>基于 Rust 的开源 OpenCode V2 客户端，支持通过配对 HTTPS 从手机远程操控本机 AI 编程会话。</summary><br/>
+
+  支持直接通过本机自签或自定义证书配对连接电脑上的 CodeNomad 服务器，无需第三方中转；可在 Android 端查看并行 Git worktree 会话、审批权限、进行语音交互及接收通知，桌面端同时提供 Windows/macOS/Linux 客户端。
+
+  </details>
+
 #### 终端
 
 - [TermOne Plus](https://gitlab.com/termapps/termoneplus)
